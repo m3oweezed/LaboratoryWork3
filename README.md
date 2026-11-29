@@ -1,0 +1,49 @@
+# Laboratory Work No. 3 in the Basics of Programming course (variant 4)
+
+## Overview
+The program implements 4 functional modes accessible via the main menu, along with one utility exit command.
+All options are controlled using keys 1-5.
+
+## Run
+```bash
+dotnet run
+```
+
+## Menu of program
+### 1. Guess Function's Answer (method: `GuessAnswer`)
+User inputs 2 number: `a` and `b`, after which program calculates the function value.
+```text
+f(a, b) = (cos(π)^7 + √(ln(b⁴))) / sin²(π/2 + a·π/180)
+```
+Pre-calculation checks:
+- **Domain:** `b>0` (otherwise, a message "no solutions" is displayed)
+- **Validity of the expression under the square root:** $\ln(b^4) \ge 0$;
+- **Division by zero** in the denominator
+The result is rounded to 2 decimal places.
+Then, a mini-game is launched: the user is given 3 attempts to guess the calculated answer. An exact match wins the game; otherwise, the correct answer is displayed.
+
+### 2. Simple Math Test (method: `SimpleMathTest`)
+Generates 3 random math problems with operands ranging from 0 to 9. The operator (+, -, *) is chosen randomly. The user inputs answers, and the number of correct amswers out of 3 is displayed at the end.
+
+### 3. Sorting the Array  (method: `SortingArray`)
+The user sets the array length (as an `int`).  The array is filled with random numbers (from 1 to 99). Then:
+- create 2 copies of the original array;
+- first copy sorts by Bubble sort, second - by Shell sort;
+- the execution time is measured for each sorts using `Stopwatch`;
+- if length of array is $\le 10$, the arrays are displayed (before and after sorting); 
+- the time difference between the two algorithms is displayed in milliseconds
+
+### 4. About author (method: `AboutAuthor`)
+Just displays information ~~about me :)~~ about the author of the program.
+
+### 5. Quit (method: `QuitProgram`)
+Prompts for confirmation using keys `д`/`н` (or `y`/`n`). Protected against invalid input.
+
+## Helper Methods
+
+| Method                                           | Description                                              |
+| ------------------------------------------------ | -------------------------------------------------------- |
+| `ReadInt()`/`ReadDouble()`                       | Safe input of an integer/floating-point number with validation   |
+| `PrintArray()`                                   | Displays the array (only if length $\le 10$)                |
+| `ReadLengthArray()`                              | Input of an integer length array with validation ($>0$) |
+| `CreateArray()` / `InitArray()` / `CloneArray()` | Create, fill and copy array                              |
