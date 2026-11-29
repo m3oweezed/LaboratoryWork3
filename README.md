@@ -16,7 +16,7 @@ User inputs 2 number: `a` and `b`, after which program calculates the function v
 f(a, b) = (cos(π)^7 + √(ln(b⁴))) / sin²(π/2 + a·π/180)
 ```
 Pre-calculation checks:
-- **Domain:** `b>0` (otherwise, a message "no solutions" is displayed)
+- **Domain:** $b>0$ (otherwise, a message "no solutions" is displayed)
 - **Validity of the expression under the square root:** $\ln(b^4) \ge 0$;
 - **Division by zero** in the denominator
 The result is rounded to 2 decimal places.
