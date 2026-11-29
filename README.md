@@ -1,5 +1,7 @@
 # Laboratory Work No. 3 in the Basics of Programming course (variant 4)
 
+English | [Russian (Русский)](README_ru.md)
+
 ## Overview
 The program implements 4 functional modes accessible via the main menu, along with one utility exit command.
 All options are controlled using keys 1-5.
@@ -39,7 +41,7 @@ The user sets the array length (as an `int`).  The array is filled with random n
 Just displays information ~~about me :)~~ about the author of the program.
 
 ### 5. Quit (method: `QuitProgram`)
-Prompts for confirmation using keys `д`/`н` (or `y`/`n`). Protected against invalid input.
+Prompts for confirmation of quit using keys `д`/`н` (or `y`/`n`). Protected against invalid input.
 
 ## Helper Methods
 
