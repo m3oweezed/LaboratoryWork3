@@ -4,6 +4,8 @@
 The program implements 4 functional modes accessible via the main menu, along with one utility exit command.
 All options are controlled using keys 1-5.
 
+[This laboratory in flowcharts (draw.io)](Homework-IntroductionToSpeciality/draw.io-Lab3) (also this homework for Introduction to the Specialty course)
+
 ## Run
 ```bash
 dotnet run
